@@ -20,19 +20,19 @@ It helps users manage ticket inventory, monitor listing and transfer statuses, r
 Explore the ResellDesk dashboard and its key features.
 
 ### Dashboard Overview
-![ResellDesk Dashboard](screenshots/dashboard.png)
+![ResellDesk Dashboard](dashboard.jpg)
 
 ### Inventory Management
-![ResellDesk Inventory](screenshots/inventory.png)
+![ResellDesk Inventory](inventory.jpg)
 
 ### Sales Management
-![ResellDesk Sales](screenshots/sales.png)
+![ResellDesk Sales](sales.jpg)
 
 ### Filters and Tracking
-![ResellDesk Filters](screenshots/filters.png)
+![ResellDesk Filters](about.jpg)
 
 ### Notifications
-![ResellDesk Notifications](screenshots/notifications.png)
+![ResellDesk Notifications](notifications.jpg)
 
 
 

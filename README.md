@@ -13,6 +13,29 @@ It helps users manage ticket inventory, monitor listing and transfer statuses, r
 
 **Live Application:** https://nath-reselldesk.netlify.app
 
+
+
+## Application Screenshots
+
+Explore the ResellDesk dashboard and its key features.
+
+### Dashboard Overview
+![ResellDesk Dashboard](screenshots/dashboard.png)
+
+### Inventory Management
+![ResellDesk Inventory](screenshots/inventory.png)
+
+### Sales Management
+![ResellDesk Sales](screenshots/sales.png)
+
+### Filters and Tracking
+![ResellDesk Filters](screenshots/filters.png)
+
+### Notifications
+![ResellDesk Notifications](screenshots/notifications.png)
+
+
+
 ## Key Features
 
 - Dashboard with inventory, sales, revenue, and profit metrics.
